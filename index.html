@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>life Studio PRO </title>
+</head>
+<body>
+    <div id="neon-cursor"></div>
+    <div class="video-background">
+        <video autoplay muted loop id="myVideo">
+            <source src="/img-video/13044441_1920_1080_60fps.mp4" type="video/mp4">
+            Tu navegador no soporta el tag de video.
+        </video>
+    </div>
+    <header class="navbar">
+        <div class="logo">StudioPRO.</div>
+        <nav class="nav-links">
+            <a href="#about">Quienes somos</a>
+            <a href="#design">lifeDesign</a>
+            <a href="#photo">lifePhoto</a>
+            <a href="#film">lifeFilm</a>
+            <a href="#animation">lifeAnimation</a>
+        </nav>
+        <div class="search-and-greeting">
+            <input type="text" placeholder="Busca lo que necesitas...">
+            <span class="greeting">Welcome to our world</span>
+        </div>
+        <button class="menu-toggle">☰</button>
+    </header>
+
+    <main>
+        <section class="hero">
+
+            <h1 class="main-title">life™ <span class="pro-text">StudioPRO.</span></h1> 
+            <p class="welcome-text">
+                <span id="typing-text"></span> 
+            </p>
+        </section>
+
+        <section class="services-section">
+            <h2>¿What Does Studio PRO Do?</h2>
+            <p class="intro-text">lifeStudio PRO is an advertising agency dedicated to perform all types of advertising, artistic, corporate, and personalized pieces. We are an agency designed personally to you and your vision with a minimalist touch and creative.</p>
+            
+            <div class="gallery-grid">
+              <div class="card design-card">
+                <img src="/img-video/fotografia neon.jpg.webp" alt="lifeDesign">
+                <div class="card-content">
+                    <h3>lifeDesign</h3>
+                    <p>Ver galería completa de: Design</p>
+                </div>
+            </div>
+            
+            <div class="card photo-card">
+                <img src="/img-video/animacion abstracta.jpg.jpg" alt="lifePhoto">
+                <div class="card-content">
+                    <h3>lifePhoto</h3>
+                    <p>Ver galería completa de: Photo</p>
+                </div>
+            </div>
+
+            <div class="card film-card">
+                <img src="/img-video//fimaker.jpg.jpg" alt="lifeFilm">
+                <div class="card-content">
+                    <h3>lifeFilm</h3>
+                    <p>Ver galería completa de: Film</p>
+                </div>
+            </div>
+            
+            <div class="card animation-card">
+                <img src="/img-video/minimalista.jpg.jpg" alt="lifeAnimation">
+                <div class="card-content">
+                    <h3>lifeAnimation</h3>
+                    <p>Ver galería completa de: Animation</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="tour-section">
+            <h2>Our Tour</h2>
+            <p>Nuestro trabajo ha sido reconocido profesionalmente en países como Jerusalén, USA, El Salvador, España, México, Italia y principalmente en Guatemala.</p>
+            <div class="map-placeholder">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d194348.2336911418!2d-3.844345757203274!3d40.437837282678494!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd422997800a3c81%3A0xc436dec1618c2269!2sMadrid!5e0!3m2!1ses!2ses!4v1763287152075!5m2!1ses!2ses" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+
+        <footer class="contact-footer">
+            <div class="contact-form-container">
+                <h3>Contáctanos</h3>
+                <form id="contactForm" onsubmit=" return validateForm ()">
+                    <input type="text" id="name" placeholder="Escribir nombre..." required>
+                    <input type="email" id="email" placeholder="Mail..."required>
+                    <textarea id="message" placeholder="Escribe tu mensaje..." rows="4"></textarea>
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+            
+            <div class="footer-info">
+                <h3>StudioPRO.</h3>
+                <p>Creamos una imagen diferente, minimalista y totalmente personalizada...</p>
+                <div class="social-links">
+                    </div>
+            </div>
+        </footer>
+    </main>
+    
+    <script src="script.js"></script>
+    
+</body>
+</html>
